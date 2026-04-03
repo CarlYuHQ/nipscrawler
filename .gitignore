@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+*.log
+logs_neurips_2022_2025/
+
+# Runtime debug artifacts
+*.partial
+failed_downloads.txt
+
+# Crawled datasets and generated pages
+NeurIPS20??-*/
+_tmp_smoke/
+_tmp_neurips_test/
+
+# Generated statistics/docs
+neurips_2022_2025_stats.md
+
